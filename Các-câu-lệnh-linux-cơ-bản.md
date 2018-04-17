@@ -1,11 +1,11 @@
 # Các câu lệnh linux cơ bản
 
-## Liệt kê thư mục, file
+### Liệt kê thư mục, file
 
-## Phân quyền chmod
+### Phân quyền chmod
 
-## Di chuyển 
+### Di chuyển 
 
-## Xóa thư mục 
+### Xóa thư mục 
 
-## Xóa file
+### Xóa file
