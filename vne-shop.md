@@ -1,4 +1,5 @@
 search ->call( tìm call của rabbit mq
+***
 `$rpcClientData = $rabbitRPCClient->call(array(
                 'message' => \Zend\Json\Json::encode(array(
                 	'code' => $couponCode,
