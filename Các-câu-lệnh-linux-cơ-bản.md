@@ -7,5 +7,7 @@
 ### Di chuyển 
 
 ### Xóa thư mục 
+access 172.30.114.4 
+username : datdx2 - pass : datdx2@123
 rm -rf folder_path
 ### Xóa file
