@@ -7,5 +7,5 @@
 ### Di chuyển 
 
 ### Xóa thư mục 
-
+rm -rf folder_path
 ### Xóa file
