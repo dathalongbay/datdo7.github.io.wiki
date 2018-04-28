@@ -3,6 +3,7 @@
 ### Liệt kê thư mục, file
 
 ### Phân quyền chmod
+chmod -R 777 folder
 
 ### Di chuyển 
 
