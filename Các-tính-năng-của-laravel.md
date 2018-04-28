@@ -24,9 +24,9 @@ Các kiến thức cần chuẩn bị để trở thành PHP backend developer
 10. Mở rộng ra các công nghệ mới như : Nodejs, Reactjs, Elastic search ...
 
 Các trang web để học lập trình PHP Miễn Phí 
-1. 
-2. 
-3.
+1. https://freetuts.net/
+2. https://www.w3schools.com/
+3. https://www.youtube.com/
 
 Sử dụng git cơ bản 
 1. Cài đặt gitbash
