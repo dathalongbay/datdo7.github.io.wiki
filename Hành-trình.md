@@ -38,6 +38,14 @@
 38. Bán hàng trên Shopify 
 39. Woocommerce thiết kế web bán hàng chuyên nghiệp
 40. Sửa chữa máy tính cơ bản ( Cài win + phần mềm + sử lý sự cố đơn giản ) 
+41. NoSQL 
+42. Python & Diango ( Quá ít cơ hội việc làm )
+43. Ruby on Rail ( Quá ít cơ hội việc làm )
+44. Điện tử cơ bản 
+45. Sửa chữa laptop
+46. Sửa chữa điện thoại
+47. Sửa chữa máy giặt, lò vi sóng, tủ lạnh, máy điều hòa
+Tiếng anh vẫn là nhân tố làm thay đổi
 
 
 
