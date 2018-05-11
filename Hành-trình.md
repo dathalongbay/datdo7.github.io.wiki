@@ -37,7 +37,7 @@
 37. Bigweb & haravan cho kinh doanh
 38. Bán hàng trên Shopify 
 39. Woocommerce thiết kế web bán hàng chuyên nghiệp
-
+40. Sửa chữa máy tính cơ bản ( Cài win + phần mềm + sử lý sự cố đơn giản ) 
 
 
 
