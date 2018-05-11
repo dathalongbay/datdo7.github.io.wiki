@@ -31,6 +31,12 @@
 31. C# toàn tập
 32. Unity 2D & 3D
 33. C C++
+34. SEO 
+35. SEM
+36. Facebook Marketing
+37. Bigweb & haravan cho kinh doanh
+38. Bán hàng trên Shopify 
+39. Woocommerce thiết kế web bán hàng chuyên nghiệp
 
 
 
