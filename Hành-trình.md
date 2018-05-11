@@ -15,6 +15,9 @@
 15. React Native
 16. ES6 & NodeJS
 17. AngularJS & Angular
+18. Vuejs
+19. Wepack , NPM , Gulp , Bower , Gruntjs
+20. Photoshop cơ bản
 
 
 
