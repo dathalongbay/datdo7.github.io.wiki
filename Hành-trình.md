@@ -18,6 +18,14 @@
 18. Vuejs
 19. Wepack , NPM , Gulp , Bower , Gruntjs
 20. Photoshop cơ bản
+21. Cấu trúc dữ liệu và giải thuật C++
+22. Photoshop nâng cao
+23. Word, Powerpoint, Excel, Powerpoint
+24. Swift IOS
+25. Java cơ bản & nâng cao
+26. Android
+27. ASP.net MVC
+18. Java Spring
 
 
 
