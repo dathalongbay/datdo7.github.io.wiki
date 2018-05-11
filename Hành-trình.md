@@ -4,6 +4,12 @@
 4. PHP OOP => 1 project 100k
 5. PHP MVC => 1 project 200k
 6. PHP Laravel => 1 project level cơ bản 300k
-7. PHP Laravel => 1 project level nâng cao 1M
+7. PHP Laravel => 1 project level nâng cao 1M Redis , Elastic search cơ bản , Linux cơ bản
+8 . PHP Yii =>  250k - 350k
+9. Cơ sở dữ liệu quan hệ SQL 100k
+10. Wordpress 500k - 1M
+11. Magento 500k
+12. GIT & Linux & Docker
+
 
  
